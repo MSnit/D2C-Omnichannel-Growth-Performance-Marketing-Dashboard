@@ -1,0 +1,241 @@
+week_num,week_label,week_start_date,channel,platform_subchannel,campaign_id,campaign_name,ad_set_id,ad_set_name,sku_id,spend_inr,impressions,clicks,add_to_cart,orders,new_customers,revenue_inr
+1,W01,2026-09-14,Meta Ads,Instagram Reels,CMP-M01,Meta_Prospecting_Serums,META-AS01,UGC_Reels_VitC_Serum,SKU-001,100105.46,564597,14059,2650,457,313,444614.91
+1,W01,2026-09-14,Meta Ads,Advantage+ Shopping,CMP-M02,Meta_ASC_BarrierCare,META-AS02,AdvantagePlus_DPA_Ceramide,SKU-006,107942.92,622789,15246,2344,542,345,422022.39
+1,W01,2026-09-14,Meta Ads,Facebook Broad,CMP-M03,Meta_Broad_HairGrowth,META-AS03,Broad_Static_HairTonic,SKU-013,80760.54,356727,4014,398,85,68,88111.24
+1,W01,2026-09-14,Meta Ads,Instagram Carousel,CMP-M04,Meta_Retargeting_Moisturizer,META-AS04,Carousel_RTG_AquaDew,SKU-008,62961.62,334114,6690,1096,218,125,150147.36
+1,W01,2026-09-14,Meta Ads,Creator Whitelisting,CMP-M05,Meta_Collagen_Launch,META-AS05,Creator_Collagen_Broad,SKU-019,69977.13,345763,3832,306,61,54,122055.5
+1,W01,2026-09-14,Google Ads,Brand Search,CMP-G01,Google_Brand_Exact,GOOG-AS01,Brand_Exact_Kumkumadi,SKU-002,69513.7,138383,8051,1823,306,172,414148.07
+1,W01,2026-09-14,Google Ads,Performance Max,CMP-G02,Google_PMax_Sunscreen,GOOG-AS02,PMax_Hero_SPF50_Gel,SKU-007,102071.45,463691,14058,2495,592,395,435476.66
+1,W01,2026-09-14,Google Ads,Non-Brand Search,CMP-G03,Google_Generic_Skincare,GOOG-AS03,NonBrand_AntiAging_Keywords,SKU-004,82179.6,224951,5623,554,116,98,136249.77
+1,W01,2026-09-14,Google Ads,Standard Shopping,CMP-G04,Google_Shopping_Haircare,GOOG-AS04,Shopping_Argan_Serum,SKU-014,57763.67,280300,6808,920,160,103,119025.42
+1,W01,2026-09-14,Google Ads,YouTube Action,CMP-G05,Google_YT_Wellness,GOOG-AS05,YT_Shorts_BiotinGummies,SKU-021,71771.72,490267,5196,490,116,93,97127.6
+1,W01,2026-09-14,Marketplaces,Amazon Sponsored Products,CMP-A01,AMZ_SP_Niacinamide_Exact,MKTP-AS01,AMZ_SP_Niacinamide_Top,SKU-003,89905.25,359409,11387,2802,509,311,396830.85
+1,W01,2026-09-14,Marketplaces,Flipkart PLA,CMP-F01,FK_PLA_Sunscreen,MKTP-AS02,FK_PLA_MineralSPF,SKU-009,62156.55,317095,6543,1137,192,115,146306.22
+1,W01,2026-09-14,Marketplaces,Amazon Sponsored Brands,CMP-A02,AMZ_SB_HairOil_Hero,MKTP-AS03,AMZ_SB_Bhringraj_Oil,SKU-015,69024.87,318282,9600,2086,414,255,307725.69
+1,W01,2026-09-14,Marketplaces,Flipkart Display,CMP-F02,FK_Display_BodyCare,MKTP-AS04,FK_Banner_SheaLotion,SKU-011,53779.8,305127,4197,432,97,81,57035.13
+1,W01,2026-09-14,Marketplaces,Amazon Competitor,CMP-A03,AMZ_PAT_Wellness,MKTP-AS05,AMZ_Conquest_ACV_Tabs,SKU-022,51921.2,229875,4376,714,144,101,76750.75
+1,W01,2026-09-14,Quick Commerce,Blinkit Search,CMP-Q01,Blinkit_TopSlot_Cleansers,QCOM-AS01,Blinkit_Search_NeemFaceWash,SKU-010,76212.95,299857,11953,3218,616,375,319073.4
+1,W01,2026-09-14,Quick Commerce,Zepto Brand Booster,CMP-Q02,Zepto_Boost_LipCare,QCOM-AS02,Zepto_InApp_LipBalm,SKU-012,54936.58,224781,7961,2015,505,336,225832.12
+1,W01,2026-09-14,Quick Commerce,Blinkit Category Banner,CMP-Q03,Blinkit_Banner_Haircare,QCOM-AS03,Blinkit_Banner_OnionShampoo,SKU-016,63773.51,298858,7926,1492,278,186,179159.42
+1,W01,2026-09-14,Quick Commerce,Zepto Evening Impulse,CMP-Q04,Zepto_Impulse_Hydration,QCOM-AS04,Zepto_Slot_Electrolytes,SKU-023,45627.75,205933,3397,416,87,68,45207.46
+1,W01,2026-09-14,Quick Commerce,Blinkit Cart Builder,CMP-Q05,Blinkit_Cart_TravelKit,QCOM-AS05,Blinkit_Cart_AMPM_Kit,SKU-024,48589.15,193620,4270,704,104,77,133131.56
+2,W02,2026-09-21,Meta Ads,Instagram Reels,CMP-M01,Meta_Prospecting_Serums,META-AS01,UGC_Reels_VitC_Serum,SKU-001,100464.79,513268,13454,2189,475,318,448673.91
+2,W02,2026-09-21,Meta Ads,Advantage+ Shopping,CMP-M02,Meta_ASC_BarrierCare,META-AS02,AdvantagePlus_DPA_Ceramide,SKU-006,121611.84,666432,15267,2403,590,355,493623.12
+2,W02,2026-09-21,Meta Ads,Facebook Broad,CMP-M03,Meta_Broad_HairGrowth,META-AS03,Broad_Static_HairTonic,SKU-013,86145.82,402114,4016,373,77,59,83066.32
+2,W02,2026-09-21,Meta Ads,Instagram Carousel,CMP-M04,Meta_Retargeting_Moisturizer,META-AS04,Carousel_RTG_AquaDew,SKU-008,63302.32,319063,6015,856,195,113,139260.73
+2,W02,2026-09-21,Meta Ads,Creator Whitelisting,CMP-M05,Meta_Collagen_Launch,META-AS05,Creator_Collagen_Broad,SKU-019,75927.56,322904,3985,324,60,44,103618.54
+2,W02,2026-09-21,Google Ads,Brand Search,CMP-G01,Google_Brand_Exact,GOOG-AS01,Brand_Exact_Kumkumadi,SKU-002,78696.56,152583,8137,1668,297,163,414421.56
+2,W02,2026-09-21,Google Ads,Performance Max,CMP-G02,Google_PMax_Sunscreen,GOOG-AS02,PMax_Hero_SPF50_Gel,SKU-007,104485.44,419576,12807,2237,576,393,424280.28
+2,W02,2026-09-21,Google Ads,Non-Brand Search,CMP-G03,Google_Generic_Skincare,GOOG-AS03,NonBrand_AntiAging_Keywords,SKU-004,88546.35,265247,6337,671,138,116,150239.04
+2,W02,2026-09-21,Google Ads,Standard Shopping,CMP-G04,Google_Shopping_Haircare,GOOG-AS04,Shopping_Argan_Serum,SKU-014,64067.2,277100,7583,1047,210,136,162088.65
+2,W02,2026-09-21,Google Ads,YouTube Action,CMP-G05,Google_YT_Wellness,GOOG-AS05,YT_Shorts_BiotinGummies,SKU-021,71303.44,454677,4807,453,102,83,84659.75
+2,W02,2026-09-21,Marketplaces,Amazon Sponsored Products,CMP-A01,AMZ_SP_Niacinamide_Exact,MKTP-AS01,AMZ_SP_Niacinamide_Top,SKU-003,97228.96,405814,12443,2873,593,375,442539.75
+2,W02,2026-09-21,Marketplaces,Flipkart PLA,CMP-F01,FK_PLA_Sunscreen,MKTP-AS02,FK_PLA_MineralSPF,SKU-009,68481.21,346008,7621,1274,232,142,181489.97
+2,W02,2026-09-21,Marketplaces,Amazon Sponsored Brands,CMP-A02,AMZ_SB_HairOil_Hero,MKTP-AS03,AMZ_SB_Bhringraj_Oil,SKU-015,72190.45,329760,9080,1920,402,240,302515.09
+2,W02,2026-09-21,Marketplaces,Flipkart Display,CMP-F02,FK_Display_BodyCare,MKTP-AS04,FK_Banner_SheaLotion,SKU-011,56970.59,332068,4661,442,107,87,63182.29
+2,W02,2026-09-21,Marketplaces,Amazon Competitor,CMP-A03,AMZ_PAT_Wellness,MKTP-AS05,AMZ_Conquest_ACV_Tabs,SKU-022,51505.68,221082,4891,777,157,112,92030.74
+2,W02,2026-09-21,Quick Commerce,Blinkit Search,CMP-Q01,Blinkit_TopSlot_Cleansers,QCOM-AS01,Blinkit_Search_NeemFaceWash,SKU-010,80442.87,306469,11719,3419,668,414,342674.24
+2,W02,2026-09-21,Quick Commerce,Zepto Brand Booster,CMP-Q02,Zepto_Boost_LipCare,QCOM-AS02,Zepto_InApp_LipBalm,SKU-012,58322.7,263063,9711,2935,571,363,247012.03
+2,W02,2026-09-21,Quick Commerce,Blinkit Category Banner,CMP-Q03,Blinkit_Banner_Haircare,QCOM-AS03,Blinkit_Banner_OnionShampoo,SKU-016,61874.04,280584,7027,1346,256,193,162591.73
+2,W02,2026-09-21,Quick Commerce,Zepto Evening Impulse,CMP-Q04,Zepto_Impulse_Hydration,QCOM-AS04,Zepto_Slot_Electrolytes,SKU-023,47633.65,191088,3543,469,106,79,54104.53
+2,W02,2026-09-21,Quick Commerce,Blinkit Cart Builder,CMP-Q05,Blinkit_Cart_TravelKit,QCOM-AS05,Blinkit_Cart_AMPM_Kit,SKU-024,55287.91,206929,4893,861,121,64,146674.77
+3,W03,2026-09-28,Meta Ads,Instagram Reels,CMP-M01,Meta_Prospecting_Serums,META-AS01,UGC_Reels_VitC_Serum,SKU-001,99467.79,521838,12941,2401,506,357,513980.62
+3,W03,2026-09-28,Meta Ads,Advantage+ Shopping,CMP-M02,Meta_ASC_BarrierCare,META-AS02,AdvantagePlus_DPA_Ceramide,SKU-006,129741.47,726225,16340,2960,610,425,496505.34
+3,W03,2026-09-28,Meta Ads,Facebook Broad,CMP-M03,Meta_Broad_HairGrowth,META-AS03,Broad_Static_HairTonic,SKU-013,85210.81,384968,4046,373,86,71,80047.04
+3,W03,2026-09-28,Meta Ads,Instagram Carousel,CMP-M04,Meta_Retargeting_Moisturizer,META-AS04,Carousel_RTG_AquaDew,SKU-008,66929.49,331414,6872,1052,224,131,159696.9
+3,W03,2026-09-28,Meta Ads,Creator Whitelisting,CMP-M05,Meta_Collagen_Launch,META-AS05,Creator_Collagen_Broad,SKU-019,85278.14,376443,4185,324,69,60,127342.44
+3,W03,2026-09-28,Google Ads,Brand Search,CMP-G01,Google_Brand_Exact,GOOG-AS01,Brand_Exact_Kumkumadi,SKU-002,77837.77,146351,8166,1781,305,200,422468.11
+3,W03,2026-09-28,Google Ads,Performance Max,CMP-G02,Google_PMax_Sunscreen,GOOG-AS02,PMax_Hero_SPF50_Gel,SKU-007,109039.41,463210,14076,2554,548,394,405314.02
+3,W03,2026-09-28,Google Ads,Non-Brand Search,CMP-G03,Google_Generic_Skincare,GOOG-AS03,NonBrand_AntiAging_Keywords,SKU-004,84621.37,220288,5735,583,126,105,138146.07
+3,W03,2026-09-28,Google Ads,Standard Shopping,CMP-G04,Google_Shopping_Haircare,GOOG-AS04,Shopping_Argan_Serum,SKU-014,62862.14,282845,7267,1085,175,121,139714.51
+3,W03,2026-09-28,Google Ads,YouTube Action,CMP-G05,Google_YT_Wellness,GOOG-AS05,YT_Shorts_BiotinGummies,SKU-021,69268.89,486172,5141,448,114,93,96987.52
+3,W03,2026-09-28,Marketplaces,Amazon Sponsored Products,CMP-A01,AMZ_SP_Niacinamide_Exact,MKTP-AS01,AMZ_SP_Niacinamide_Top,SKU-003,96385.03,401028,12825,3054,595,381,454712.8
+3,W03,2026-09-28,Marketplaces,Flipkart PLA,CMP-F01,FK_PLA_Sunscreen,MKTP-AS02,FK_PLA_MineralSPF,SKU-009,66720.78,328964,7135,1195,223,150,177044.74
+3,W03,2026-09-28,Marketplaces,Amazon Sponsored Brands,CMP-A02,AMZ_SB_HairOil_Hero,MKTP-AS03,AMZ_SB_Bhringraj_Oil,SKU-015,81569.11,377804,10842,2193,479,291,362907.19
+3,W03,2026-09-28,Marketplaces,Flipkart Display,CMP-F02,FK_Display_BodyCare,MKTP-AS04,FK_Banner_SheaLotion,SKU-011,55719.09,342109,4507,467,108,82,59719.99
+3,W03,2026-09-28,Marketplaces,Amazon Competitor,CMP-A03,AMZ_PAT_Wellness,MKTP-AS05,AMZ_Conquest_ACV_Tabs,SKU-022,52731.84,259342,5708,816,181,120,100946.07
+3,W03,2026-09-28,Quick Commerce,Blinkit Search,CMP-Q01,Blinkit_TopSlot_Cleansers,QCOM-AS01,Blinkit_Search_NeemFaceWash,SKU-010,85150.35,322193,11753,3390,642,374,330767.87
+3,W03,2026-09-28,Quick Commerce,Zepto Brand Booster,CMP-Q02,Zepto_Boost_LipCare,QCOM-AS02,Zepto_InApp_LipBalm,SKU-012,57492.25,246841,9026,2449,576,369,248587.05
+3,W03,2026-09-28,Quick Commerce,Blinkit Category Banner,CMP-Q03,Blinkit_Banner_Haircare,QCOM-AS03,Blinkit_Banner_OnionShampoo,SKU-016,68711.88,325855,9432,1709,287,179,175783.42
+3,W03,2026-09-28,Quick Commerce,Zepto Evening Impulse,CMP-Q04,Zepto_Impulse_Hydration,QCOM-AS04,Zepto_Slot_Electrolytes,SKU-023,51984.54,201747,3350,438,96,69,47542.93
+3,W03,2026-09-28,Quick Commerce,Blinkit Cart Builder,CMP-Q05,Blinkit_Cart_TravelKit,QCOM-AS05,Blinkit_Cart_AMPM_Kit,SKU-024,56138.94,210060,4554,783,113,74,153409.5
+4,W04,2026-10-05,Meta Ads,Instagram Reels,CMP-M01,Meta_Prospecting_Serums,META-AS01,UGC_Reels_VitC_Serum,SKU-001,105747.15,592794,13502,2448,510,377,506396.87
+4,W04,2026-10-05,Meta Ads,Advantage+ Shopping,CMP-M02,Meta_ASC_BarrierCare,META-AS02,AdvantagePlus_DPA_Ceramide,SKU-006,128421.21,774575,18420,3314,712,471,591407.55
+4,W04,2026-10-05,Meta Ads,Facebook Broad,CMP-M03,Meta_Broad_HairGrowth,META-AS03,Broad_Static_HairTonic,SKU-013,92204.91,442066,4738,434,98,73,94308.06
+4,W04,2026-10-05,Meta Ads,Instagram Carousel,CMP-M04,Meta_Retargeting_Moisturizer,META-AS04,Carousel_RTG_AquaDew,SKU-008,68885.98,315506,5680,894,209,119,152892.94
+4,W04,2026-10-05,Meta Ads,Creator Whitelisting,CMP-M05,Meta_Collagen_Launch,META-AS05,Creator_Collagen_Broad,SKU-019,81311.52,345829,4400,355,72,64,127452.68
+4,W04,2026-10-05,Google Ads,Brand Search,CMP-G01,Google_Brand_Exact,GOOG-AS01,Brand_Exact_Kumkumadi,SKU-002,85822.52,153924,8715,1823,294,183,408463.38
+4,W04,2026-10-05,Google Ads,Performance Max,CMP-G02,Google_PMax_Sunscreen,GOOG-AS02,PMax_Hero_SPF50_Gel,SKU-007,115999.19,507279,15619,2902,700,459,518702.78
+4,W04,2026-10-05,Google Ads,Non-Brand Search,CMP-G03,Google_Generic_Skincare,GOOG-AS03,NonBrand_AntiAging_Keywords,SKU-004,87841.68,244216,4998,550,101,76,109663.97
+4,W04,2026-10-05,Google Ads,Standard Shopping,CMP-G04,Google_Shopping_Haircare,GOOG-AS04,Shopping_Argan_Serum,SKU-014,72242.57,342603,8622,1174,219,153,167353.76
+4,W04,2026-10-05,Google Ads,YouTube Action,CMP-G05,Google_YT_Wellness,GOOG-AS05,YT_Shorts_BiotinGummies,SKU-021,78372.67,502024,5532,481,129,106,110843.02
+4,W04,2026-10-05,Marketplaces,Amazon Sponsored Products,CMP-A01,AMZ_SP_Niacinamide_Exact,MKTP-AS01,AMZ_SP_Niacinamide_Top,SKU-003,95352.74,389704,11526,2892,542,351,422034.81
+4,W04,2026-10-05,Marketplaces,Flipkart PLA,CMP-F01,FK_PLA_Sunscreen,MKTP-AS02,FK_PLA_MineralSPF,SKU-009,70600.34,342691,7410,1197,230,161,183033.97
+4,W04,2026-10-05,Marketplaces,Amazon Sponsored Brands,CMP-A02,AMZ_SB_HairOil_Hero,MKTP-AS03,AMZ_SB_Bhringraj_Oil,SKU-015,81853.82,358818,10420,2186,454,286,340975.67
+4,W04,2026-10-05,Marketplaces,Flipkart Display,CMP-F02,FK_Display_BodyCare,MKTP-AS04,FK_Banner_SheaLotion,SKU-011,57214.88,345879,4342,413,104,85,58950.58
+4,W04,2026-10-05,Marketplaces,Amazon Competitor,CMP-A03,AMZ_PAT_Wellness,MKTP-AS05,AMZ_Conquest_ACV_Tabs,SKU-022,52184.6,232542,4726,657,152,97,83990.75
+4,W04,2026-10-05,Quick Commerce,Blinkit Search,CMP-Q01,Blinkit_TopSlot_Cleansers,QCOM-AS01,Blinkit_Search_NeemFaceWash,SKU-010,84809.58,325637,9959,2942,599,380,308518.6
+4,W04,2026-10-05,Quick Commerce,Zepto Brand Booster,CMP-Q02,Zepto_Boost_LipCare,QCOM-AS02,Zepto_InApp_LipBalm,SKU-012,59814.23,264632,9659,2530,583,376,256486.48
+4,W04,2026-10-05,Quick Commerce,Blinkit Category Banner,CMP-Q03,Blinkit_Banner_Haircare,QCOM-AS03,Blinkit_Banner_OnionShampoo,SKU-016,69117.3,311547,7774,1569,268,189,178514.89
+4,W04,2026-10-05,Quick Commerce,Zepto Evening Impulse,CMP-Q04,Zepto_Impulse_Hydration,QCOM-AS04,Zepto_Slot_Electrolytes,SKU-023,50314.18,183965,2953,405,92,72,45539.99
+4,W04,2026-10-05,Quick Commerce,Blinkit Cart Builder,CMP-Q05,Blinkit_Cart_TravelKit,QCOM-AS05,Blinkit_Cart_AMPM_Kit,SKU-024,65752.83,234819,5422,887,138,82,183834.17
+5,W05,2026-10-12,Meta Ads,Instagram Reels,CMP-M01,Meta_Prospecting_Serums,META-AS01,UGC_Reels_VitC_Serum,SKU-001,121284.09,639751,15342,2702,564,415,549185.8
+5,W05,2026-10-12,Meta Ads,Advantage+ Shopping,CMP-M02,Meta_ASC_BarrierCare,META-AS02,AdvantagePlus_DPA_Ceramide,SKU-006,146588.85,848048,17873,3232,651,411,532219.16
+5,W05,2026-10-12,Meta Ads,Facebook Broad,CMP-M03,Meta_Broad_HairGrowth,META-AS03,Broad_Static_HairTonic,SKU-013,98019.53,439951,5012,486,103,77,104442.08
+5,W05,2026-10-12,Meta Ads,Instagram Carousel,CMP-M04,Meta_Retargeting_Moisturizer,META-AS04,Carousel_RTG_AquaDew,SKU-008,74537.12,395856,7852,1219,254,147,170327.32
+5,W05,2026-10-12,Meta Ads,Creator Whitelisting,CMP-M05,Meta_Collagen_Launch,META-AS05,Creator_Collagen_Broad,SKU-019,93588.18,374193,4517,369,72,59,133379.18
+5,W05,2026-10-12,Google Ads,Brand Search,CMP-G01,Google_Brand_Exact,GOOG-AS01,Brand_Exact_Kumkumadi,SKU-002,89081.57,157066,8311,1796,312,179,432373.28
+5,W05,2026-10-12,Google Ads,Performance Max,CMP-G02,Google_PMax_Sunscreen,GOOG-AS02,PMax_Hero_SPF50_Gel,SKU-007,115859.63,489080,15273,2773,696,471,516757.07
+5,W05,2026-10-12,Google Ads,Non-Brand Search,CMP-G03,Google_Generic_Skincare,GOOG-AS03,NonBrand_AntiAging_Keywords,SKU-004,92777.52,262843,6703,754,143,117,156210.84
+5,W05,2026-10-12,Google Ads,Standard Shopping,CMP-G04,Google_Shopping_Haircare,GOOG-AS04,Shopping_Argan_Serum,SKU-014,65544.56,307537,7394,930,221,144,179337.05
+5,W05,2026-10-12,Google Ads,YouTube Action,CMP-G05,Google_YT_Wellness,GOOG-AS05,YT_Shorts_BiotinGummies,SKU-021,83281.51,540613,5926,568,137,107,116453.1
+5,W05,2026-10-12,Marketplaces,Amazon Sponsored Products,CMP-A01,AMZ_SP_Niacinamide_Exact,MKTP-AS01,AMZ_SP_Niacinamide_Top,SKU-003,107853.53,444766,13421,3284,571,391,450217.45
+5,W05,2026-10-12,Marketplaces,Flipkart PLA,CMP-F01,FK_PLA_Sunscreen,MKTP-AS02,FK_PLA_MineralSPF,SKU-009,79258.12,373319,8649,1486,266,171,211074.04
+5,W05,2026-10-12,Marketplaces,Amazon Sponsored Brands,CMP-A02,AMZ_SB_HairOil_Hero,MKTP-AS03,AMZ_SB_Bhringraj_Oil,SKU-015,80333.96,345946,9867,2073,426,275,318044.73
+5,W05,2026-10-12,Marketplaces,Flipkart Display,CMP-F02,FK_Display_BodyCare,MKTP-AS04,FK_Banner_SheaLotion,SKU-011,67232.09,395790,5471,552,117,93,65362.47
+5,W05,2026-10-12,Marketplaces,Amazon Competitor,CMP-A03,AMZ_PAT_Wellness,MKTP-AS05,AMZ_Conquest_ACV_Tabs,SKU-022,57459.8,267519,5515,877,187,132,105696.18
+5,W05,2026-10-12,Quick Commerce,Blinkit Search,CMP-Q01,Blinkit_TopSlot_Cleansers,QCOM-AS01,Blinkit_Search_NeemFaceWash,SKU-010,89867.16,351943,12765,3481,773,496,402393.13
+5,W05,2026-10-12,Quick Commerce,Zepto Brand Booster,CMP-Q02,Zepto_Boost_LipCare,QCOM-AS02,Zepto_InApp_LipBalm,SKU-012,73601.54,339359,12074,3585,753,471,333202.53
+5,W05,2026-10-12,Quick Commerce,Blinkit Category Banner,CMP-Q03,Blinkit_Banner_Haircare,QCOM-AS03,Blinkit_Banner_OnionShampoo,SKU-016,71054.14,317313,8316,1547,288,213,181692.5
+5,W05,2026-10-12,Quick Commerce,Zepto Evening Impulse,CMP-Q04,Zepto_Impulse_Hydration,QCOM-AS04,Zepto_Slot_Electrolytes,SKU-023,58334.47,230259,3543,501,111,83,56048.66
+5,W05,2026-10-12,Quick Commerce,Blinkit Cart Builder,CMP-Q05,Blinkit_Cart_TravelKit,QCOM-AS05,Blinkit_Cart_AMPM_Kit,SKU-024,58957.43,225875,5171,881,139,92,176271.07
+6,W06,2026-10-19,Meta Ads,Instagram Reels,CMP-M01,Meta_Prospecting_Serums,META-AS01,UGC_Reels_VitC_Serum,SKU-001,137065.34,697092,16408,2957,646,454,611326.01
+6,W06,2026-10-19,Meta Ads,Advantage+ Shopping,CMP-M02,Meta_ASC_BarrierCare,META-AS02,AdvantagePlus_DPA_Ceramide,SKU-006,158261.78,842191,20126,3078,762,510,625566.58
+6,W06,2026-10-19,Meta Ads,Facebook Broad,CMP-M03,Meta_Broad_HairGrowth,META-AS03,Broad_Static_HairTonic,SKU-013,115966.8,531504,6011,524,133,111,135919.04
+6,W06,2026-10-19,Meta Ads,Instagram Carousel,CMP-M04,Meta_Retargeting_Moisturizer,META-AS04,Carousel_RTG_AquaDew,SKU-008,81729.29,406983,7175,1061,242,149,166303.01
+6,W06,2026-10-19,Meta Ads,Creator Whitelisting,CMP-M05,Meta_Collagen_Launch,META-AS05,Creator_Collagen_Broad,SKU-019,95492.66,389367,4814,417,76,66,126432.43
+6,W06,2026-10-19,Google Ads,Brand Search,CMP-G01,Google_Brand_Exact,GOOG-AS01,Brand_Exact_Kumkumadi,SKU-002,103396.51,196549,10891,2234,397,202,542885.94
+6,W06,2026-10-19,Google Ads,Performance Max,CMP-G02,Google_PMax_Sunscreen,GOOG-AS02,PMax_Hero_SPF50_Gel,SKU-007,150756.55,594843,18494,3192,781,517,596476.96
+6,W06,2026-10-19,Google Ads,Non-Brand Search,CMP-G03,Google_Generic_Skincare,GOOG-AS03,NonBrand_AntiAging_Keywords,SKU-004,116687.54,316771,7384,786,160,129,169089.08
+6,W06,2026-10-19,Google Ads,Standard Shopping,CMP-G04,Google_Shopping_Haircare,GOOG-AS04,Shopping_Argan_Serum,SKU-014,70606.63,309455,8209,1194,197,115,150278.57
+6,W06,2026-10-19,Google Ads,YouTube Action,CMP-G05,Google_YT_Wellness,GOOG-AS05,YT_Shorts_BiotinGummies,SKU-021,98591.84,642045,7051,571,155,129,135481.41
+6,W06,2026-10-19,Marketplaces,Amazon Sponsored Products,CMP-A01,AMZ_SP_Niacinamide_Exact,MKTP-AS01,AMZ_SP_Niacinamide_Top,SKU-003,123705.48,552988,16433,3829,737,512,573804.52
+6,W06,2026-10-19,Marketplaces,Flipkart PLA,CMP-F01,FK_PLA_Sunscreen,MKTP-AS02,FK_PLA_MineralSPF,SKU-009,86996.02,407280,8658,1439,264,168,206804.42
+6,W06,2026-10-19,Marketplaces,Amazon Sponsored Brands,CMP-A02,AMZ_SB_HairOil_Hero,MKTP-AS03,AMZ_SB_Bhringraj_Oil,SKU-015,95396.13,396920,11391,2388,511,336,382614.32
+6,W06,2026-10-19,Marketplaces,Flipkart Display,CMP-F02,FK_Display_BodyCare,MKTP-AS04,FK_Banner_SheaLotion,SKU-011,74913.63,481145,6044,580,143,108,85057.46
+6,W06,2026-10-19,Marketplaces,Amazon Competitor,CMP-A03,AMZ_PAT_Wellness,MKTP-AS05,AMZ_Conquest_ACV_Tabs,SKU-022,65690.5,300500,6688,895,222,157,126720.85
+6,W06,2026-10-19,Quick Commerce,Blinkit Search,CMP-Q01,Blinkit_TopSlot_Cleansers,QCOM-AS01,Blinkit_Search_NeemFaceWash,SKU-010,106924.63,386844,13577,3591,735,466,378855.71
+6,W06,2026-10-19,Quick Commerce,Zepto Brand Booster,CMP-Q02,Zepto_Boost_LipCare,QCOM-AS02,Zepto_InApp_LipBalm,SKU-012,77925.35,323699,11779,3069,697,420,303335.56
+6,W06,2026-10-19,Quick Commerce,Blinkit Category Banner,CMP-Q03,Blinkit_Banner_Haircare,QCOM-AS03,Blinkit_Banner_OnionShampoo,SKU-016,86043.94,400697,10734,2020,364,241,230434.88
+6,W06,2026-10-19,Quick Commerce,Zepto Evening Impulse,CMP-Q04,Zepto_Impulse_Hydration,QCOM-AS04,Zepto_Slot_Electrolytes,SKU-023,71772.06,302777,5461,716,166,120,84818.49
+6,W06,2026-10-19,Quick Commerce,Blinkit Cart Builder,CMP-Q05,Blinkit_Cart_TravelKit,QCOM-AS05,Blinkit_Cart_AMPM_Kit,SKU-024,74269.58,260993,5996,1085,140,83,175075.02
+7,W07,2026-10-26,Meta Ads,Instagram Reels,CMP-M01,Meta_Prospecting_Serums,META-AS01,UGC_Reels_VitC_Serum,SKU-001,137867.11,763859,17968,2925,676,471,647377.94
+7,W07,2026-10-26,Meta Ads,Advantage+ Shopping,CMP-M02,Meta_ASC_BarrierCare,META-AS02,AdvantagePlus_DPA_Ceramide,SKU-006,170865.8,1018983,22785,3803,828,527,677076.66
+7,W07,2026-10-26,Meta Ads,Facebook Broad,CMP-M03,Meta_Broad_HairGrowth,META-AS03,Broad_Static_HairTonic,SKU-013,123473.24,544090,5956,536,131,105,140983.87
+7,W07,2026-10-26,Meta Ads,Instagram Carousel,CMP-M04,Meta_Retargeting_Moisturizer,META-AS04,Carousel_RTG_AquaDew,SKU-008,94469.32,462553,8744,1216,287,164,190077.32
+7,W07,2026-10-26,Meta Ads,Creator Whitelisting,CMP-M05,Meta_Collagen_Launch,META-AS05,Creator_Collagen_Broad,SKU-019,106755.32,434870,4945,396,81,56,134566.51
+7,W07,2026-10-26,Google Ads,Brand Search,CMP-G01,Google_Brand_Exact,GOOG-AS01,Brand_Exact_Kumkumadi,SKU-002,95644.89,188602,9807,2144,334,187,454748.86
+7,W07,2026-10-26,Google Ads,Performance Max,CMP-G02,Google_PMax_Sunscreen,GOOG-AS02,PMax_Hero_SPF50_Gel,SKU-007,145783.56,600690,17911,3554,750,494,554946.98
+7,W07,2026-10-26,Google Ads,Non-Brand Search,CMP-G03,Google_Generic_Skincare,GOOG-AS03,NonBrand_AntiAging_Keywords,SKU-004,109973.5,289501,7430,832,176,133,198437.86
+7,W07,2026-10-26,Google Ads,Standard Shopping,CMP-G04,Google_Shopping_Haircare,GOOG-AS04,Shopping_Argan_Serum,SKU-014,83970.97,365930,9776,1323,255,156,195148.0
+7,W07,2026-10-26,Google Ads,YouTube Action,CMP-G05,Google_YT_Wellness,GOOG-AS05,YT_Shorts_BiotinGummies,SKU-021,93976.78,606768,6570,596,145,123,113632.4
+7,W07,2026-10-26,Marketplaces,Amazon Sponsored Products,CMP-A01,AMZ_SP_Niacinamide_Exact,MKTP-AS01,AMZ_SP_Niacinamide_Top,SKU-003,139524.15,543070,17675,4174,733,453,565084.14
+7,W07,2026-10-26,Marketplaces,Flipkart PLA,CMP-F01,FK_PLA_Sunscreen,MKTP-AS02,FK_PLA_MineralSPF,SKU-009,94687.55,428087,10713,1669,330,225,260333.46
+7,W07,2026-10-26,Marketplaces,Amazon Sponsored Brands,CMP-A02,AMZ_SB_HairOil_Hero,MKTP-AS03,AMZ_SB_Bhringraj_Oil,SKU-015,103074.04,455987,13471,2880,607,394,436915.52
+7,W07,2026-10-26,Marketplaces,Flipkart Display,CMP-F02,FK_Display_BodyCare,MKTP-AS04,FK_Banner_SheaLotion,SKU-011,83156.71,452698,5638,591,137,108,80033.02
+7,W07,2026-10-26,Marketplaces,Amazon Competitor,CMP-A03,AMZ_PAT_Wellness,MKTP-AS05,AMZ_Conquest_ACV_Tabs,SKU-022,71660.79,311802,6507,940,195,129,106779.18
+7,W07,2026-10-26,Quick Commerce,Blinkit Search,CMP-Q01,Blinkit_TopSlot_Cleansers,QCOM-AS01,Blinkit_Search_NeemFaceWash,SKU-010,116234.39,421183,14895,3926,836,513,427180.01
+7,W07,2026-10-26,Quick Commerce,Zepto Brand Booster,CMP-Q02,Zepto_Boost_LipCare,QCOM-AS02,Zepto_InApp_LipBalm,SKU-012,75104.7,294434,10948,3013,627,396,280083.86
+7,W07,2026-10-26,Quick Commerce,Blinkit Category Banner,CMP-Q03,Blinkit_Banner_Haircare,QCOM-AS03,Blinkit_Banner_OnionShampoo,SKU-016,91876.22,392148,10927,2090,397,260,255909.97
+7,W07,2026-10-26,Quick Commerce,Zepto Evening Impulse,CMP-Q04,Zepto_Impulse_Hydration,QCOM-AS04,Zepto_Slot_Electrolytes,SKU-023,72362.39,276463,4670,620,138,107,71662.51
+7,W07,2026-10-26,Quick Commerce,Blinkit Cart Builder,CMP-Q05,Blinkit_Cart_TravelKit,QCOM-AS05,Blinkit_Cart_AMPM_Kit,SKU-024,83012.75,301071,6890,1199,175,99,217991.36
+8,W08,2026-11-02,Meta Ads,Instagram Reels,CMP-M01,Meta_Prospecting_Serums,META-AS01,UGC_Reels_VitC_Serum,SKU-001,131025.5,654652,16167,2737,580,407,551533.18
+8,W08,2026-11-02,Meta Ads,Advantage+ Shopping,CMP-M02,Meta_ASC_BarrierCare,META-AS02,AdvantagePlus_DPA_Ceramide,SKU-006,151519.88,837796,19092,3226,647,460,522334.72
+8,W08,2026-11-02,Meta Ads,Facebook Broad,CMP-M03,Meta_Broad_HairGrowth,META-AS03,Broad_Static_HairTonic,SKU-013,102526.49,434837,5015,437,103,85,106447.37
+8,W08,2026-11-02,Meta Ads,Instagram Carousel,CMP-M04,Meta_Retargeting_Moisturizer,META-AS04,Carousel_RTG_AquaDew,SKU-008,78805.96,415281,8316,1245,263,150,186436.24
+8,W08,2026-11-02,Meta Ads,Creator Whitelisting,CMP-M05,Meta_Collagen_Launch,META-AS05,Creator_Collagen_Broad,SKU-019,97800.46,409010,5020,390,88,70,159784.42
+8,W08,2026-11-02,Google Ads,Brand Search,CMP-G01,Google_Brand_Exact,GOOG-AS01,Brand_Exact_Kumkumadi,SKU-002,99205.4,183660,10532,2340,351,186,463603.69
+8,W08,2026-11-02,Google Ads,Performance Max,CMP-G02,Google_PMax_Sunscreen,GOOG-AS02,PMax_Hero_SPF50_Gel,SKU-007,135897.68,584693,18725,3615,754,466,567319.71
+8,W08,2026-11-02,Google Ads,Non-Brand Search,CMP-G03,Google_Generic_Skincare,GOOG-AS03,NonBrand_AntiAging_Keywords,SKU-004,109163.53,284602,7000,719,160,131,175633.31
+8,W08,2026-11-02,Google Ads,Standard Shopping,CMP-G04,Google_Shopping_Haircare,GOOG-AS04,Shopping_Argan_Serum,SKU-014,79417.33,361384,8843,1236,240,145,189047.27
+8,W08,2026-11-02,Google Ads,YouTube Action,CMP-G05,Google_YT_Wellness,GOOG-AS05,YT_Shorts_BiotinGummies,SKU-021,86758.9,525063,5528,430,110,97,97077.37
+8,W08,2026-11-02,Marketplaces,Amazon Sponsored Products,CMP-A01,AMZ_SP_Niacinamide_Exact,MKTP-AS01,AMZ_SP_Niacinamide_Top,SKU-003,115624.41,464428,15379,3754,665,413,507724.02
+8,W08,2026-11-02,Marketplaces,Flipkart PLA,CMP-F01,FK_PLA_Sunscreen,MKTP-AS02,FK_PLA_MineralSPF,SKU-009,85281.01,410766,8863,1546,264,167,209173.81
+8,W08,2026-11-02,Marketplaces,Amazon Sponsored Brands,CMP-A02,AMZ_SB_HairOil_Hero,MKTP-AS03,AMZ_SB_Bhringraj_Oil,SKU-015,94705.38,378717,11191,2464,490,277,366301.31
+8,W08,2026-11-02,Marketplaces,Flipkart Display,CMP-F02,FK_Display_BodyCare,MKTP-AS04,FK_Banner_SheaLotion,SKU-011,74261.6,423865,5168,514,120,93,69865.08
+8,W08,2026-11-02,Marketplaces,Amazon Competitor,CMP-A03,AMZ_PAT_Wellness,MKTP-AS05,AMZ_Conquest_ACV_Tabs,SKU-022,66178.38,301131,6410,1042,221,157,122555.03
+8,W08,2026-11-02,Quick Commerce,Blinkit Search,CMP-Q01,Blinkit_TopSlot_Cleansers,QCOM-AS01,Blinkit_Search_NeemFaceWash,SKU-010,106774.78,378251,14575,3708,870,574,435904.51
+8,W08,2026-11-02,Quick Commerce,Zepto Brand Booster,CMP-Q02,Zepto_Boost_LipCare,QCOM-AS02,Zepto_InApp_LipBalm,SKU-012,72978.42,309280,12087,3254,751,489,325493.13
+8,W08,2026-11-02,Quick Commerce,Blinkit Category Banner,CMP-Q03,Blinkit_Banner_Haircare,QCOM-AS03,Blinkit_Banner_OnionShampoo,SKU-016,82750.28,350188,8932,1755,295,211,183898.7
+8,W08,2026-11-02,Quick Commerce,Zepto Evening Impulse,CMP-Q04,Zepto_Impulse_Hydration,QCOM-AS04,Zepto_Slot_Electrolytes,SKU-023,66627.37,250158,4385,568,123,101,64996.71
+8,W08,2026-11-02,Quick Commerce,Blinkit Cart Builder,CMP-Q05,Blinkit_Cart_TravelKit,QCOM-AS05,Blinkit_Cart_AMPM_Kit,SKU-024,72484.92,253960,6175,1055,143,84,179023.39
+9,W09,2026-11-09,Meta Ads,Instagram Reels,CMP-M01,Meta_Prospecting_Serums,META-AS01,UGC_Reels_VitC_Serum,SKU-001,116711.12,600191,15020,2774,531,352,516459.22
+9,W09,2026-11-09,Meta Ads,Advantage+ Shopping,CMP-M02,Meta_ASC_BarrierCare,META-AS02,AdvantagePlus_DPA_Ceramide,SKU-006,133723.54,779124,18235,3070,710,465,554115.07
+9,W09,2026-11-09,Meta Ads,Facebook Broad,CMP-M03,Meta_Broad_HairGrowth,META-AS03,Broad_Static_HairTonic,SKU-013,97712.62,429131,4398,432,91,68,98643.6
+9,W09,2026-11-09,Meta Ads,Instagram Carousel,CMP-M04,Meta_Retargeting_Moisturizer,META-AS04,Carousel_RTG_AquaDew,SKU-008,75270.88,370209,7473,1152,228,130,154493.13
+9,W09,2026-11-09,Meta Ads,Creator Whitelisting,CMP-M05,Meta_Collagen_Launch,META-AS05,Creator_Collagen_Broad,SKU-019,85623.01,342285,3754,279,59,50,100779.52
+9,W09,2026-11-09,Google Ads,Brand Search,CMP-G01,Google_Brand_Exact,GOOG-AS01,Brand_Exact_Kumkumadi,SKU-002,80745.84,151800,8047,1870,285,145,373951.52
+9,W09,2026-11-09,Google Ads,Performance Max,CMP-G02,Google_PMax_Sunscreen,GOOG-AS02,PMax_Hero_SPF50_Gel,SKU-007,118955.42,510577,16282,2958,720,510,533202.83
+9,W09,2026-11-09,Google Ads,Non-Brand Search,CMP-G03,Google_Generic_Skincare,GOOG-AS03,NonBrand_AntiAging_Keywords,SKU-004,97791.97,276540,6840,786,161,139,173875.44
+9,W09,2026-11-09,Google Ads,Standard Shopping,CMP-G04,Google_Shopping_Haircare,GOOG-AS04,Shopping_Argan_Serum,SKU-014,64611.26,270019,6614,985,180,111,137364.8
+9,W09,2026-11-09,Google Ads,YouTube Action,CMP-G05,Google_YT_Wellness,GOOG-AS05,YT_Shorts_BiotinGummies,SKU-021,69907.53,433135,4699,431,106,92,90130.85
+9,W09,2026-11-09,Marketplaces,Amazon Sponsored Products,CMP-A01,AMZ_SP_Niacinamide_Exact,MKTP-AS01,AMZ_SP_Niacinamide_Top,SKU-003,104760.65,378506,11945,2949,540,346,401173.07
+9,W09,2026-11-09,Marketplaces,Flipkart PLA,CMP-F01,FK_PLA_Sunscreen,MKTP-AS02,FK_PLA_MineralSPF,SKU-009,77073.56,371937,8910,1455,270,181,218333.28
+9,W09,2026-11-09,Marketplaces,Amazon Sponsored Brands,CMP-A02,AMZ_SB_HairOil_Hero,MKTP-AS03,AMZ_SB_Bhringraj_Oil,SKU-015,78152.8,331761,9296,2041,392,241,279610.36
+9,W09,2026-11-09,Marketplaces,Flipkart Display,CMP-F02,FK_Display_BodyCare,MKTP-AS04,FK_Banner_SheaLotion,SKU-011,62009.13,337912,4434,437,107,73,59048.32
+9,W09,2026-11-09,Marketplaces,Amazon Competitor,CMP-A03,AMZ_PAT_Wellness,MKTP-AS05,AMZ_Conquest_ACV_Tabs,SKU-022,58303.76,255736,5629,816,190,136,104294.79
+9,W09,2026-11-09,Quick Commerce,Blinkit Search,CMP-Q01,Blinkit_TopSlot_Cleansers,QCOM-AS01,Blinkit_Search_NeemFaceWash,SKU-010,90433.99,324203,13214,3772,787,462,405074.2
+9,W09,2026-11-09,Quick Commerce,Zepto Brand Booster,CMP-Q02,Zepto_Boost_LipCare,QCOM-AS02,Zepto_InApp_LipBalm,SKU-012,64544.57,265219,9821,2806,586,360,254243.58
+9,W09,2026-11-09,Quick Commerce,Blinkit Category Banner,CMP-Q03,Blinkit_Banner_Haircare,QCOM-AS03,Blinkit_Banner_OnionShampoo,SKU-016,75070.04,337300,7403,1374,270,162,170419.94
+9,W09,2026-11-09,Quick Commerce,Zepto Evening Impulse,CMP-Q04,Zepto_Impulse_Hydration,QCOM-AS04,Zepto_Slot_Electrolytes,SKU-023,55639.53,217641,4010,546,114,80,54766.58
+9,W09,2026-11-09,Quick Commerce,Blinkit Cart Builder,CMP-Q05,Blinkit_Cart_TravelKit,QCOM-AS05,Blinkit_Cart_AMPM_Kit,SKU-024,63695.27,230323,5711,1060,146,94,185314.74
+10,W10,2026-11-16,Meta Ads,Instagram Reels,CMP-M01,Meta_Prospecting_Serums,META-AS01,UGC_Reels_VitC_Serum,SKU-001,112034.68,673234,15908,2803,621,467,601414.95
+10,W10,2026-11-16,Meta Ads,Advantage+ Shopping,CMP-M02,Meta_ASC_BarrierCare,META-AS02,AdvantagePlus_DPA_Ceramide,SKU-006,141659.29,744547,16445,2871,660,412,538248.8
+10,W10,2026-11-16,Meta Ads,Facebook Broad,CMP-M03,Meta_Broad_HairGrowth,META-AS03,Broad_Static_HairTonic,SKU-013,98721.27,441957,4580,406,97,77,99636.59
+10,W10,2026-11-16,Meta Ads,Instagram Carousel,CMP-M04,Meta_Retargeting_Moisturizer,META-AS04,Carousel_RTG_AquaDew,SKU-008,74827.42,351940,7309,1131,251,149,173869.86
+10,W10,2026-11-16,Meta Ads,Creator Whitelisting,CMP-M05,Meta_Collagen_Launch,META-AS05,Creator_Collagen_Broad,SKU-019,90838.62,382936,4608,397,75,62,130911.99
+10,W10,2026-11-16,Google Ads,Brand Search,CMP-G01,Google_Brand_Exact,GOOG-AS01,Brand_Exact_Kumkumadi,SKU-002,91926.84,154767,8484,1920,336,195,466500.69
+10,W10,2026-11-16,Google Ads,Performance Max,CMP-G02,Google_PMax_Sunscreen,GOOG-AS02,PMax_Hero_SPF50_Gel,SKU-007,131592.56,533026,17029,3256,726,483,544559.94
+10,W10,2026-11-16,Google Ads,Non-Brand Search,CMP-G03,Google_Generic_Skincare,GOOG-AS03,NonBrand_AntiAging_Keywords,SKU-004,100892.82,269511,6297,715,125,106,140276.66
+10,W10,2026-11-16,Google Ads,Standard Shopping,CMP-G04,Google_Shopping_Haircare,GOOG-AS04,Shopping_Argan_Serum,SKU-014,75718.14,339031,8932,1205,243,175,186855.53
+10,W10,2026-11-16,Google Ads,YouTube Action,CMP-G05,Google_YT_Wellness,GOOG-AS05,YT_Shorts_BiotinGummies,SKU-021,81758.28,537202,5670,525,120,100,91711.74
+10,W10,2026-11-16,Marketplaces,Amazon Sponsored Products,CMP-A01,AMZ_SP_Niacinamide_Exact,MKTP-AS01,AMZ_SP_Niacinamide_Top,SKU-003,117179.36,434621,14298,3435,649,446,485917.07
+10,W10,2026-11-16,Marketplaces,Flipkart PLA,CMP-F01,FK_PLA_Sunscreen,MKTP-AS02,FK_PLA_MineralSPF,SKU-009,74080.85,334542,6603,951,183,114,144733.96
+10,W10,2026-11-16,Marketplaces,Amazon Sponsored Brands,CMP-A02,AMZ_SB_HairOil_Hero,MKTP-AS03,AMZ_SB_Bhringraj_Oil,SKU-015,82836.27,367441,9994,2207,422,272,317620.71
+10,W10,2026-11-16,Marketplaces,Flipkart Display,CMP-F02,FK_Display_BodyCare,MKTP-AS04,FK_Banner_SheaLotion,SKU-011,68217.4,387740,5217,480,131,95,72623.26
+10,W10,2026-11-16,Marketplaces,Amazon Competitor,CMP-A03,AMZ_PAT_Wellness,MKTP-AS05,AMZ_Conquest_ACV_Tabs,SKU-022,63934.74,283728,6288,939,227,156,122565.36
+10,W10,2026-11-16,Quick Commerce,Blinkit Search,CMP-Q01,Blinkit_TopSlot_Cleansers,QCOM-AS01,Blinkit_Search_NeemFaceWash,SKU-010,89413.45,338974,11558,3338,694,464,352998.55
+10,W10,2026-11-16,Quick Commerce,Zepto Brand Booster,CMP-Q02,Zepto_Boost_LipCare,QCOM-AS02,Zepto_InApp_LipBalm,SKU-012,68362.39,315628,10661,2874,639,401,279878.76
+10,W10,2026-11-16,Quick Commerce,Blinkit Category Banner,CMP-Q03,Blinkit_Banner_Haircare,QCOM-AS03,Blinkit_Banner_OnionShampoo,SKU-016,73976.93,330076,8981,1738,314,206,217397.12
+10,W10,2026-11-16,Quick Commerce,Zepto Evening Impulse,CMP-Q04,Zepto_Impulse_Hydration,QCOM-AS04,Zepto_Slot_Electrolytes,SKU-023,59007.29,239850,4177,561,122,95,64380.81
+10,W10,2026-11-16,Quick Commerce,Blinkit Cart Builder,CMP-Q05,Blinkit_Cart_TravelKit,QCOM-AS05,Blinkit_Cart_AMPM_Kit,SKU-024,63501.63,231946,5357,1013,135,88,170065.96
+11,W11,2026-11-23,Meta Ads,Instagram Reels,CMP-M01,Meta_Prospecting_Serums,META-AS01,UGC_Reels_VitC_Serum,SKU-001,130892.41,636805,15288,2742,565,405,546077.24
+11,W11,2026-11-23,Meta Ads,Advantage+ Shopping,CMP-M02,Meta_ASC_BarrierCare,META-AS02,AdvantagePlus_DPA_Ceramide,SKU-006,146582.93,794398,17400,2896,672,463,529117.08
+11,W11,2026-11-23,Meta Ads,Facebook Broad,CMP-M03,Meta_Broad_HairGrowth,META-AS03,Broad_Static_HairTonic,SKU-013,104793.31,468502,4944,451,86,67,86827.16
+11,W11,2026-11-23,Meta Ads,Instagram Carousel,CMP-M04,Meta_Retargeting_Moisturizer,META-AS04,Carousel_RTG_AquaDew,SKU-008,76664.32,350725,6937,1013,221,122,152051.2
+11,W11,2026-11-23,Meta Ads,Creator Whitelisting,CMP-M05,Meta_Collagen_Launch,META-AS05,Creator_Collagen_Broad,SKU-019,91015.63,370061,4517,346,77,64,140371.59
+11,W11,2026-11-23,Google Ads,Brand Search,CMP-G01,Google_Brand_Exact,GOOG-AS01,Brand_Exact_Kumkumadi,SKU-002,97159.55,173970,10449,2447,363,223,509053.88
+11,W11,2026-11-23,Google Ads,Performance Max,CMP-G02,Google_PMax_Sunscreen,GOOG-AS02,PMax_Hero_SPF50_Gel,SKU-007,133916.72,553088,18501,3585,842,583,624672.04
+11,W11,2026-11-23,Google Ads,Non-Brand Search,CMP-G03,Google_Generic_Skincare,GOOG-AS03,NonBrand_AntiAging_Keywords,SKU-004,101761.13,268037,6560,662,140,113,152360.96
+11,W11,2026-11-23,Google Ads,Standard Shopping,CMP-G04,Google_Shopping_Haircare,GOOG-AS04,Shopping_Argan_Serum,SKU-014,77055.37,351638,8303,1196,229,157,172915.11
+11,W11,2026-11-23,Google Ads,YouTube Action,CMP-G05,Google_YT_Wellness,GOOG-AS05,YT_Shorts_BiotinGummies,SKU-021,90737.86,541567,6558,560,149,123,129781.63
+11,W11,2026-11-23,Marketplaces,Amazon Sponsored Products,CMP-A01,AMZ_SP_Niacinamide_Exact,MKTP-AS01,AMZ_SP_Niacinamide_Top,SKU-003,112890.55,461983,12978,3180,601,375,471522.9
+11,W11,2026-11-23,Marketplaces,Flipkart PLA,CMP-F01,FK_PLA_Sunscreen,MKTP-AS02,FK_PLA_MineralSPF,SKU-009,79931.87,389551,8888,1434,262,182,196440.91
+11,W11,2026-11-23,Marketplaces,Amazon Sponsored Brands,CMP-A02,AMZ_SB_HairOil_Hero,MKTP-AS03,AMZ_SB_Bhringraj_Oil,SKU-015,89105.5,351029,9687,2213,452,306,328829.28
+11,W11,2026-11-23,Marketplaces,Flipkart Display,CMP-F02,FK_Display_BodyCare,MKTP-AS04,FK_Banner_SheaLotion,SKU-011,69709.81,388946,4847,498,122,93,67814.99
+11,W11,2026-11-23,Marketplaces,Amazon Competitor,CMP-A03,AMZ_PAT_Wellness,MKTP-AS05,AMZ_Conquest_ACV_Tabs,SKU-022,62614.26,250454,5365,828,181,130,98094.42
+11,W11,2026-11-23,Quick Commerce,Blinkit Search,CMP-Q01,Blinkit_TopSlot_Cleansers,QCOM-AS01,Blinkit_Search_NeemFaceWash,SKU-010,96601.09,335580,11024,3141,762,475,384209.54
+11,W11,2026-11-23,Quick Commerce,Zepto Brand Booster,CMP-Q02,Zepto_Boost_LipCare,QCOM-AS02,Zepto_InApp_LipBalm,SKU-012,76795.07,319760,11259,3134,714,431,314406.86
+11,W11,2026-11-23,Quick Commerce,Blinkit Category Banner,CMP-Q03,Blinkit_Banner_Haircare,QCOM-AS03,Blinkit_Banner_OnionShampoo,SKU-016,76687.19,323874,8096,1483,266,175,170751.39
+11,W11,2026-11-23,Quick Commerce,Zepto Evening Impulse,CMP-Q04,Zepto_Impulse_Hydration,QCOM-AS04,Zepto_Slot_Electrolytes,SKU-023,64816.28,256638,4128,574,127,102,59712.32
+11,W11,2026-11-23,Quick Commerce,Blinkit Cart Builder,CMP-Q05,Blinkit_Cart_TravelKit,QCOM-AS05,Blinkit_Cart_AMPM_Kit,SKU-024,66910.83,224343,5021,919,113,66,133691.99
+12,W12,2026-11-30,Meta Ads,Instagram Reels,CMP-M01,Meta_Prospecting_Serums,META-AS01,UGC_Reels_VitC_Serum,SKU-001,126925.14,678419,15400,2824,505,398,493356.61
+12,W12,2026-11-30,Meta Ads,Advantage+ Shopping,CMP-M02,Meta_ASC_BarrierCare,META-AS02,AdvantagePlus_DPA_Ceramide,SKU-006,163267.77,948199,20706,3596,772,490,625121.54
+12,W12,2026-11-30,Meta Ads,Facebook Broad,CMP-M03,Meta_Broad_HairGrowth,META-AS03,Broad_Static_HairTonic,SKU-013,110251.48,516035,5843,562,126,101,135456.08
+12,W12,2026-11-30,Meta Ads,Instagram Carousel,CMP-M04,Meta_Retargeting_Moisturizer,META-AS04,Carousel_RTG_AquaDew,SKU-008,78840.5,378102,7439,1221,256,174,180548.65
+12,W12,2026-11-30,Meta Ads,Creator Whitelisting,CMP-M05,Meta_Collagen_Launch,META-AS05,Creator_Collagen_Broad,SKU-019,99922.2,410523,4848,368,73,58,136965.32
+12,W12,2026-11-30,Google Ads,Brand Search,CMP-G01,Google_Brand_Exact,GOOG-AS01,Brand_Exact_Kumkumadi,SKU-002,95887.37,163414,9391,1971,343,190,469480.73
+12,W12,2026-11-30,Google Ads,Performance Max,CMP-G02,Google_PMax_Sunscreen,GOOG-AS02,PMax_Hero_SPF50_Gel,SKU-007,132613.22,513980,17202,2986,704,481,536930.92
+12,W12,2026-11-30,Google Ads,Non-Brand Search,CMP-G03,Google_Generic_Skincare,GOOG-AS03,NonBrand_AntiAging_Keywords,SKU-004,103564.85,272759,6205,679,135,112,151449.88
+12,W12,2026-11-30,Google Ads,Standard Shopping,CMP-G04,Google_Shopping_Haircare,GOOG-AS04,Shopping_Argan_Serum,SKU-014,76765.78,347079,8569,1172,229,170,179073.45
+12,W12,2026-11-30,Google Ads,YouTube Action,CMP-G05,Google_YT_Wellness,GOOG-AS05,YT_Shorts_BiotinGummies,SKU-021,91759.54,558346,5747,524,129,112,104031.76
+12,W12,2026-11-30,Marketplaces,Amazon Sponsored Products,CMP-A01,AMZ_SP_Niacinamide_Exact,MKTP-AS01,AMZ_SP_Niacinamide_Top,SKU-003,122837.58,485972,14439,3224,680,435,520035.39
+12,W12,2026-11-30,Marketplaces,Flipkart PLA,CMP-F01,FK_PLA_Sunscreen,MKTP-AS02,FK_PLA_MineralSPF,SKU-009,82975.88,388684,8319,1344,239,137,179250.5
+12,W12,2026-11-30,Marketplaces,Amazon Sponsored Brands,CMP-A02,AMZ_SB_HairOil_Hero,MKTP-AS03,AMZ_SB_Bhringraj_Oil,SKU-015,97830.23,381460,10704,2498,447,265,330512.08
+12,W12,2026-11-30,Marketplaces,Flipkart Display,CMP-F02,FK_Display_BodyCare,MKTP-AS04,FK_Banner_SheaLotion,SKU-011,69343.32,395757,4876,495,116,83,66054.16
+12,W12,2026-11-30,Marketplaces,Amazon Competitor,CMP-A03,AMZ_PAT_Wellness,MKTP-AS05,AMZ_Conquest_ACV_Tabs,SKU-022,64979.2,282082,5919,776,204,148,110939.86
+12,W12,2026-11-30,Quick Commerce,Blinkit Search,CMP-Q01,Blinkit_TopSlot_Cleansers,QCOM-AS01,Blinkit_Search_NeemFaceWash,SKU-010,100916.51,372722,11764,3087,680,432,346557.1
+12,W12,2026-11-30,Quick Commerce,Zepto Brand Booster,CMP-Q02,Zepto_Boost_LipCare,QCOM-AS02,Zepto_InApp_LipBalm,SKU-012,78149.0,314305,12858,3459,761,477,336192.94
+12,W12,2026-11-30,Quick Commerce,Blinkit Category Banner,CMP-Q03,Blinkit_Banner_Haircare,QCOM-AS03,Blinkit_Banner_OnionShampoo,SKU-016,81553.35,326484,7746,1327,241,159,160887.26
+12,W12,2026-11-30,Quick Commerce,Zepto Evening Impulse,CMP-Q04,Zepto_Impulse_Hydration,QCOM-AS04,Zepto_Slot_Electrolytes,SKU-023,61495.85,258478,4254,559,123,85,62339.12
+12,W12,2026-11-30,Quick Commerce,Blinkit Cart Builder,CMP-Q05,Blinkit_Cart_TravelKit,QCOM-AS05,Blinkit_Cart_AMPM_Kit,SKU-024,71628.69,246044,5756,1026,158,98,211611.35

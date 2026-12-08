@@ -1,0 +1,26 @@
+sku_id,sku_name,category,mrp_inr,selling_price_inr,cogs_inr,warehouse_stock_units,dark_store_stock_units,safety_stock_units,lead_time_days,open_po_units,total_stock_units
+SKU-001,GlowC 15% Vitamin C Serum 30ml,Serums & Actives,799,699,210,210,55,350,14,900,265
+SKU-002,VedaGlow Saffron Kumkumadi Oil 30ml,Serums & Actives,1199,999,290,1650,320,320,14,500,1970
+SKU-003,ClearSkin 10% Niacinamide Serum 30ml,Serums & Actives,699,599,175,2250,520,420,12,800,2770
+SKU-004,RetiNight 0.5% Bakuchiol Serum 30ml,Serums & Actives,899,799,240,580,90,140,14,0,670
+SKU-005,HydraPlump Hyaluronic Booster 30ml,Serums & Actives,749,649,195,85,20,100,12,250,105
+SKU-006,Ceramide Barrier Repair Cream 50g,Sunscreen & Moisturizers,649,579,170,2400,560,450,10,700,2960
+SKU-007,UltraMatte Invisible SPF 50 Gel 50g,Sunscreen & Moisturizers,599,529,155,820,210,380,14,950,1030
+SKU-008,AquaDew Gel Moisturizer 50g,Sunscreen & Moisturizers,549,489,145,920,200,200,10,0,1120
+SKU-009,Detan Mineral SPF 50 Lotion 100ml,Sunscreen & Moisturizers,699,619,185,960,220,220,12,300,1180
+SKU-010,Neem & Salicylic Gentle Face Wash 100ml,Sunscreen & Moisturizers,399,349,105,3100,880,550,10,1200,3980
+SKU-011,Shea & Kokum Deep Body Lotion 250ml,Sunscreen & Moisturizers,499,449,140,540,110,130,10,0,650
+SKU-012,Rosehip Peptide Lip Balm 10g,Sunscreen & Moisturizers,349,299,85,290,95,340,10,1100,385
+SKU-013,Redensyl & Rosemary Hair Growth Tonic 50ml,Haircare & Scalp,849,749,225,520,100,140,14,200,620
+SKU-014,Argan & Keratin Frizz Control Serum 100ml,Haircare & Scalp,599,549,165,340,80,210,12,450,420
+SKU-015,Bhringraj Cold-Pressed Hair Oil 200ml,Haircare & Scalp,649,579,175,230,65,310,14,850,295
+SKU-016,Onion & Biotin Anti-Hairfall Shampoo 250ml,Haircare & Scalp,499,449,135,430,120,240,10,550,550
+SKU-017,Peptide Scalp Exfoliating Scrub 150g,Haircare & Scalp,699,629,190,42,12,110,14,350,54
+SKU-018,Amla & Shikakai Conditioning Mask 200g,Haircare & Scalp,549,499,150,460,90,130,12,0,550
+SKU-019,Marine Collagen Glow Sachets (30s),Daily Wellness,1499,1299,440,480,80,130,18,200,560
+SKU-020,Ashwagandha KSM-66 Calm Capsules (60s),Daily Wellness,799,699,215,76,18,100,14,300,94
+SKU-021,Biotin & Zinc Hair Gummies (30s),Daily Wellness,699,599,180,620,120,140,14,0,740
+SKU-022,Apple Cider Vinegar Effervescent Tabs (20s),Daily Wellness,499,429,125,280,60,180,12,450,340
+SKU-023,Nimbu Fizz Hydration Electrolytes (15s),Daily Wellness,399,349,100,640,170,140,10,0,810
+SKU-024,Complete AM-PM Skincare Travel Kit,Serums & Actives,999,899,280,92,28,190,14,500,120
+SKU-025,Turmeric & Kojic Brightening Soap Bar 100g,Sunscreen & Moisturizers,299,249,70,840,220,190,10,300,1060
